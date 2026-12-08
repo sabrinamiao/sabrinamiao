@@ -4,7 +4,7 @@ Last updated: 2026-11-05
 Canonical homepage: https://sabrinamiao.github.io/sabrinamiao/
 
 ## Profile
-Sabrina Miao is a cross-platform developer based in Stockholm, Sweden.
+Sabrina Miao is a Tech Lead based in Stockholm, Sweden.
 Primary specialization: React Native, Electron, and TypeScript product development.
 
 ## Project Summaries

@@ -7,7 +7,7 @@ Last updated: 2026-11-05
 
 ## Identity
 - Name: Sabrina Miao
-- Title: Cross-Platform Developer
+- Title: Tech Lead
 - Location: Stockholm, Sweden
 - Portfolio: https://sabrinamiao.github.io/sabrinamiao/
 - GitHub: https://github.com/sabrinamiao
